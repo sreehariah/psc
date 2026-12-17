@@ -25,9 +25,11 @@ window.addEventListener('appinstalled', () => {
 });
 const isStandalone = () =>
   matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
-const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
+const ua = navigator.userAgent;
+const isIOS = () => /iphone|ipad|ipod/i.test(ua) && !window.MSStream;
+// Always offer install while the app isn't already installed/running standalone.
 const canOfferInstall = () =>
-  !isStandalone() && localStorage.getItem('installed') !== '1' && (deferredPrompt || isIOS());
+  !isStandalone() && localStorage.getItem('installed') !== '1';
 
 async function doInstall() {
   if (deferredPrompt) {
@@ -36,21 +38,39 @@ async function doInstall() {
     deferredPrompt = null;
     if (outcome === 'accepted') localStorage.setItem('installed', '1');
     route();
-  } else if (isIOS()) {
-    iosInstallSheet();
+    return;
   }
+  manualInstallSheet(); // native prompt unavailable → show how-to
 }
-function iosInstallSheet() {
+
+// Platform-aware manual instructions when the browser won't fire a prompt.
+function installSteps() {
+  if (isIOS()) {
+    const fx = /crios|fxios/i.test(ua);
+    return ['📲 Install on iPhone / iPad',
+      'Open this page in <strong>Safari</strong>' + (fx ? ' (not this browser — iOS only installs from Safari)' : '') + '.',
+      'Tap the <strong>Share</strong> button (□↑).',
+      'Tap <strong>“Add to Home Screen”</strong>, then <strong>Add</strong>.'];
+  }
+  if (/android/i.test(ua)) {
+    return ['📲 Install on Android',
+      'Open the browser <strong>⋮ menu</strong> (top-right).',
+      'Tap <strong>“Install app”</strong> or <strong>“Add to Home screen”</strong>.',
+      'Confirm — the icon lands on your home screen.'];
+  }
+  return ['📲 Install on your computer',
+    'In Chrome or Edge, click the <strong>install icon</strong> (⊕ / monitor) at the right of the address bar.',
+    'Or open the <strong>⋮ menu → “Install SI PSC Prep…”</strong>.',
+    'Confirm to open it as its own app window.'];
+}
+function manualInstallSheet() {
+  const [title, ...steps] = installSteps();
   const close = () => sheet.remove();
   const sheet = el('div', { class: 'sheet-backdrop', onclick: (e) => { if (e.target === sheet) close(); } }, [
     el('div', { class: 'sheet' }, [
-      el('h3', {}, '📲 Install on your iPhone'),
-      el('p', { class: 'muted' }, 'Safari doesn’t show an install button — add it to your Home Screen:'),
-      el('ol', {}, [
-        el('li', { html: 'Tap the <strong>Share</strong> button (□↑) in Safari’s toolbar.' }),
-        el('li', { html: 'Scroll and tap <strong>“Add to Home Screen”</strong>.' }),
-        el('li', { html: 'Tap <strong>Add</strong> — the app icon appears on your Home Screen.' }),
-      ]),
+      el('h3', {}, title),
+      el('p', { class: 'muted' }, 'Your browser didn’t offer a one-tap install, so add it manually:'),
+      el('ol', {}, steps.map((s) => el('li', { html: s }))),
       el('button', { class: 'btn primary', onclick: close }, 'Got it'),
     ]),
   ]);
