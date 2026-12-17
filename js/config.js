@@ -8,7 +8,7 @@ export const SUPABASE_URL = 'https://dhxqiifkmyxdnqbprucz.supabase.co';
 export const SUPABASE_ANON_KEY = 'sb_publishable_yG7ttCsS36OPCQvzPuVgvQ_fqXOUllh';
 
 // VAPID public key for Web Push (generate per README). Leave blank to disable push.
-export const VAPID_PUBLIC_KEY = '';
+export const VAPID_PUBLIC_KEY = 'BOAasSagFBf5EjpenRoXsw7GfVlgufTulBb1I0w3l0zLV6iC0b6sELnFSGX7b4yCr_eq2Y5RLUVDKF5_z8p1WMg';
 
 // App base path. For GitHub Pages project sites it must match the repo name,
 // e.g. '/psc/'. For a user/root site or custom domain use '/'.
