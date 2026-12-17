@@ -1,0 +1,1612 @@
+[
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'brave':",
+  "options": [
+   "false",
+   "furious",
+   "courageous",
+   "gorgeous"
+  ],
+  "answer": 2,
+  "explanation": "A synonym of 'brave' is 'courageous'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'happy':",
+  "options": [
+   "vague",
+   "joyful",
+   "commence",
+   "simple"
+  ],
+  "answer": 1,
+  "explanation": "A synonym of 'happy' is 'joyful'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'huge':",
+  "options": [
+   "large",
+   "swift",
+   "enormous",
+   "arduous"
+  ],
+  "answer": 2,
+  "explanation": "A synonym of 'huge' is 'enormous'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'fast':",
+  "options": [
+   "rapid",
+   "frightened",
+   "swift",
+   "sagacious"
+  ],
+  "answer": 0,
+  "explanation": "A synonym of 'fast' is 'rapid'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'angry':",
+  "options": [
+   "poor",
+   "dull",
+   "benevolent",
+   "furious"
+  ],
+  "answer": 3,
+  "explanation": "A synonym of 'angry' is 'furious'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'rich':",
+  "options": [
+   "simple",
+   "courageous",
+   "old",
+   "wealthy"
+  ],
+  "answer": 3,
+  "explanation": "A synonym of 'rich' is 'wealthy'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'clever':",
+  "options": [
+   "harsh",
+   "rapid",
+   "silent",
+   "intelligent"
+  ],
+  "answer": 3,
+  "explanation": "A synonym of 'clever' is 'intelligent'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'calm':",
+  "options": [
+   "courageous",
+   "assist",
+   "tranquil",
+   "dull"
+  ],
+  "answer": 2,
+  "explanation": "A synonym of 'calm' is 'tranquil'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'begin':",
+  "options": [
+   "furious",
+   "clumsy",
+   "slow",
+   "commence"
+  ],
+  "answer": 3,
+  "explanation": "A synonym of 'begin' is 'commence'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'end':",
+  "options": [
+   "benevolent",
+   "noisy",
+   "clumsy",
+   "terminate"
+  ],
+  "answer": 3,
+  "explanation": "A synonym of 'end' is 'terminate'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'famous':",
+  "options": [
+   "faithful",
+   "renowned",
+   "tiny",
+   "gentle"
+  ],
+  "answer": 1,
+  "explanation": "A synonym of 'famous' is 'renowned'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'honest':",
+  "options": [
+   "short",
+   "poor",
+   "truthful",
+   "dull"
+  ],
+  "answer": 2,
+  "explanation": "A synonym of 'honest' is 'truthful'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'sad':",
+  "options": [
+   "brilliant",
+   "sorrowful",
+   "joyful",
+   "complex"
+  ],
+  "answer": 1,
+  "explanation": "A synonym of 'sad' is 'sorrowful'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'strong':",
+  "options": [
+   "swift",
+   "powerful",
+   "benevolent",
+   "sagacious"
+  ],
+  "answer": 1,
+  "explanation": "A synonym of 'strong' is 'powerful'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'weak':",
+  "options": [
+   "feeble",
+   "tranquil",
+   "assist",
+   "gorgeous"
+  ],
+  "answer": 0,
+  "explanation": "A synonym of 'weak' is 'feeble'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'beautiful':",
+  "options": [
+   "terminate",
+   "gorgeous",
+   "dull",
+   "joyful"
+  ],
+  "answer": 1,
+  "explanation": "A synonym of 'beautiful' is 'gorgeous'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'difficult':",
+  "options": [
+   "arduous",
+   "tranquil",
+   "faithful",
+   "frightened"
+  ],
+  "answer": 0,
+  "explanation": "A synonym of 'difficult' is 'arduous'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'easy':",
+  "options": [
+   "hostile",
+   "poor",
+   "tranquil",
+   "simple"
+  ],
+  "answer": 3,
+  "explanation": "A synonym of 'easy' is 'simple'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'afraid':",
+  "options": [
+   "large",
+   "frightened",
+   "powerful",
+   "arduous"
+  ],
+  "answer": 1,
+  "explanation": "A synonym of 'afraid' is 'frightened'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'help':",
+  "options": [
+   "renowned",
+   "hostile",
+   "assist",
+   "harsh"
+  ],
+  "answer": 2,
+  "explanation": "A synonym of 'help' is 'assist'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'big':",
+  "options": [
+   "courageous",
+   "false",
+   "large",
+   "minor"
+  ],
+  "answer": 2,
+  "explanation": "A synonym of 'big' is 'large'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'small':",
+  "options": [
+   "sagacious",
+   "clumsy",
+   "powerful",
+   "tiny"
+  ],
+  "answer": 3,
+  "explanation": "A synonym of 'small' is 'tiny'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'ancient':",
+  "options": [
+   "tiny",
+   "arduous",
+   "old",
+   "commence"
+  ],
+  "answer": 2,
+  "explanation": "A synonym of 'ancient' is 'old'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'quick':",
+  "options": [
+   "complex",
+   "swift",
+   "harsh",
+   "gorgeous"
+  ],
+  "answer": 1,
+  "explanation": "A synonym of 'quick' is 'swift'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'wise':",
+  "options": [
+   "sagacious",
+   "terminate",
+   "assist",
+   "commence"
+  ],
+  "answer": 0,
+  "explanation": "A synonym of 'wise' is 'sagacious'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'brief':",
+  "options": [
+   "short",
+   "brilliant",
+   "joyful",
+   "truthful"
+  ],
+  "answer": 0,
+  "explanation": "A synonym of 'brief' is 'short'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'loyal':",
+  "options": [
+   "gorgeous",
+   "faithful",
+   "courageous",
+   "cruel"
+  ],
+  "answer": 1,
+  "explanation": "A synonym of 'loyal' is 'faithful'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'generous':",
+  "options": [
+   "clumsy",
+   "commence",
+   "hostile",
+   "benevolent"
+  ],
+  "answer": 3,
+  "explanation": "A synonym of 'generous' is 'benevolent'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'bright':",
+  "options": [
+   "gorgeous",
+   "gentle",
+   "vague",
+   "brilliant"
+  ],
+  "answer": 3,
+  "explanation": "A synonym of 'bright' is 'brilliant'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the SYNONYM of 'quiet':",
+  "options": [
+   "feeble",
+   "truthful",
+   "poor",
+   "silent"
+  ],
+  "answer": 3,
+  "explanation": "A synonym of 'quiet' is 'silent'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'ancient':",
+  "options": [
+   "modern",
+   "descend",
+   "wide",
+   "opaque"
+  ],
+  "answer": 0,
+  "explanation": "The antonym of 'ancient' is 'modern'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'brave':",
+  "options": [
+   "natural",
+   "cowardly",
+   "happy",
+   "rare"
+  ],
+  "answer": 1,
+  "explanation": "The antonym of 'brave' is 'cowardly'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'victory':",
+  "options": [
+   "open",
+   "natural",
+   "export",
+   "defeat"
+  ],
+  "answer": 3,
+  "explanation": "The antonym of 'victory' is 'defeat'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'expand':",
+  "options": [
+   "timid",
+   "shrink",
+   "temporary",
+   "contract"
+  ],
+  "answer": 3,
+  "explanation": "The antonym of 'expand' is 'contract'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'accept':",
+  "options": [
+   "happy",
+   "reject",
+   "soft",
+   "rare"
+  ],
+  "answer": 1,
+  "explanation": "The antonym of 'accept' is 'reject'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'artificial':",
+  "options": [
+   "contract",
+   "natural",
+   "clean",
+   "cowardly"
+  ],
+  "answer": 1,
+  "explanation": "The antonym of 'artificial' is 'natural'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'permanent':",
+  "options": [
+   "criticize",
+   "wide",
+   "blame",
+   "temporary"
+  ],
+  "answer": 3,
+  "explanation": "The antonym of 'permanent' is 'temporary'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'praise':",
+  "options": [
+   "blame",
+   "poverty",
+   "open",
+   "criticize"
+  ],
+  "answer": 3,
+  "explanation": "The antonym of 'praise' is 'criticize'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'generous':",
+  "options": [
+   "ancient",
+   "selfish",
+   "descend",
+   "innocent"
+  ],
+  "answer": 1,
+  "explanation": "The antonym of 'generous' is 'selfish'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'humble':",
+  "options": [
+   "arrogant",
+   "poverty",
+   "soft",
+   "modern"
+  ],
+  "answer": 0,
+  "explanation": "The antonym of 'humble' is 'arrogant'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'transparent':",
+  "options": [
+   "opaque",
+   "defeat",
+   "clean",
+   "sweet"
+  ],
+  "answer": 0,
+  "explanation": "The antonym of 'transparent' is 'opaque'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'optimist':",
+  "options": [
+   "true",
+   "pessimist",
+   "wide",
+   "strong"
+  ],
+  "answer": 1,
+  "explanation": "The antonym of 'optimist' is 'pessimist'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'include':",
+  "options": [
+   "exclude",
+   "solid",
+   "rare",
+   "open"
+  ],
+  "answer": 0,
+  "explanation": "The antonym of 'include' is 'exclude'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'ascend':",
+  "options": [
+   "heavy",
+   "descend",
+   "solid",
+   "modern"
+  ],
+  "answer": 1,
+  "explanation": "The antonym of 'ascend' is 'descend'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'liquid':",
+  "options": [
+   "bright",
+   "solid",
+   "opaque",
+   "blame"
+  ],
+  "answer": 1,
+  "explanation": "The antonym of 'liquid' is 'solid'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'import':",
+  "options": [
+   "arrogant",
+   "reject",
+   "criticize",
+   "export"
+  ],
+  "answer": 3,
+  "explanation": "The antonym of 'import' is 'export'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'guilty':",
+  "options": [
+   "timid",
+   "ancient",
+   "innocent",
+   "strong"
+  ],
+  "answer": 2,
+  "explanation": "The antonym of 'guilty' is 'innocent'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'frequent':",
+  "options": [
+   "rare",
+   "true",
+   "open",
+   "arrogant"
+  ],
+  "answer": 0,
+  "explanation": "The antonym of 'frequent' is 'rare'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'visible':",
+  "options": [
+   "invisible",
+   "true",
+   "sweet",
+   "exclude"
+  ],
+  "answer": 0,
+  "explanation": "The antonym of 'visible' is 'invisible'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'benevolent':",
+  "options": [
+   "malevolent",
+   "bright",
+   "selfish",
+   "temporary"
+  ],
+  "answer": 0,
+  "explanation": "The antonym of 'benevolent' is 'malevolent'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'unite':",
+  "options": [
+   "bright",
+   "strong",
+   "contract",
+   "divide"
+  ],
+  "answer": 3,
+  "explanation": "The antonym of 'unite' is 'divide'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'expand':",
+  "options": [
+   "natural",
+   "open",
+   "invisible",
+   "shrink"
+  ],
+  "answer": 3,
+  "explanation": "The antonym of 'expand' is 'shrink'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'bold':",
+  "options": [
+   "contract",
+   "sweet",
+   "timid",
+   "modern"
+  ],
+  "answer": 2,
+  "explanation": "The antonym of 'bold' is 'timid'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'wealth':",
+  "options": [
+   "solid",
+   "soft",
+   "poverty",
+   "strong"
+  ],
+  "answer": 2,
+  "explanation": "The antonym of 'wealth' is 'poverty'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the ANTONYM of 'praise':",
+  "options": [
+   "blame",
+   "natural",
+   "sweet",
+   "bright"
+  ],
+  "answer": 0,
+  "explanation": "The antonym of 'praise' is 'blame'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the correctly spelt word:",
+  "options": [
+   "definately",
+   "definetly",
+   "definitely",
+   "definitley"
+  ],
+  "answer": 2,
+  "explanation": "The correct spelling is 'definitely'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the correctly spelt word:",
+  "options": [
+   "separate",
+   "separete",
+   "seperate",
+   "seperete"
+  ],
+  "answer": 0,
+  "explanation": "The correct spelling is 'separate'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the correctly spelt word:",
+  "options": [
+   "necessary",
+   "nessecary",
+   "neccessary",
+   "necessery"
+  ],
+  "answer": 0,
+  "explanation": "The correct spelling is 'necessary'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the correctly spelt word:",
+  "options": [
+   "government",
+   "govenment",
+   "governmant",
+   "goverment"
+  ],
+  "answer": 0,
+  "explanation": "The correct spelling is 'government'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the correctly spelt word:",
+  "options": [
+   "committee",
+   "commitee",
+   "comittee",
+   "committe"
+  ],
+  "answer": 0,
+  "explanation": "The correct spelling is 'committee'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the correctly spelt word:",
+  "options": [
+   "privelege",
+   "privilege",
+   "privilage",
+   "priviledge"
+  ],
+  "answer": 1,
+  "explanation": "The correct spelling is 'privilege'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the correctly spelt word:",
+  "options": [
+   "maintainance",
+   "maintenence",
+   "maintenance",
+   "maintanance"
+  ],
+  "answer": 2,
+  "explanation": "The correct spelling is 'maintenance'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the correctly spelt word:",
+  "options": [
+   "accommadate",
+   "accommodate",
+   "acommodate",
+   "accomodate"
+  ],
+  "answer": 1,
+  "explanation": "The correct spelling is 'accommodate'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the correctly spelt word:",
+  "options": [
+   "embaras",
+   "embarrass",
+   "embarras",
+   "embarass"
+  ],
+  "answer": 1,
+  "explanation": "The correct spelling is 'embarrass'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the correctly spelt word:",
+  "options": [
+   "beginnning",
+   "beginning",
+   "begining",
+   "beggining"
+  ],
+  "answer": 1,
+  "explanation": "The correct spelling is 'beginning'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the correctly spelt word:",
+  "options": [
+   "consience",
+   "conscience",
+   "concience",
+   "conscence"
+  ],
+  "answer": 1,
+  "explanation": "The correct spelling is 'conscience'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the correctly spelt word:",
+  "options": [
+   "liaison",
+   "liaision",
+   "liason",
+   "liasion"
+  ],
+  "answer": 0,
+  "explanation": "The correct spelling is 'liaison'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the correctly spelt word:",
+  "options": [
+   "rhytm",
+   "rythm",
+   "rhythm",
+   "rhytham"
+  ],
+  "answer": 2,
+  "explanation": "The correct spelling is 'rhythm'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'a person who writes books':",
+  "options": [
+   "veterinarian",
+   "author",
+   "novice",
+   "editor"
+  ],
+  "answer": 1,
+  "explanation": "'author' means 'a person who writes books'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'a person who studies stars':",
+  "options": [
+   "anatomy",
+   "deaf",
+   "astronomer",
+   "traitor"
+  ],
+  "answer": 2,
+  "explanation": "'astronomer' means 'a person who studies stars'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'one who cannot read or write':",
+  "options": [
+   "tyrant",
+   "illiterate",
+   "regicide",
+   "traitor"
+  ],
+  "answer": 1,
+  "explanation": "'illiterate' means 'one who cannot read or write'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'a place where money is kept':",
+  "options": [
+   "mechanic",
+   "bank",
+   "astronomer",
+   "orphan"
+  ],
+  "answer": 1,
+  "explanation": "'bank' means 'a place where money is kept'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'a doctor for animals':",
+  "options": [
+   "veterinarian",
+   "traitor",
+   "omnivore",
+   "democracy"
+  ],
+  "answer": 0,
+  "explanation": "'veterinarian' means 'a doctor for animals'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'one who loves mankind':",
+  "options": [
+   "fugitive",
+   "democracy",
+   "author",
+   "philanthropist"
+  ],
+  "answer": 3,
+  "explanation": "'philanthropist' means 'one who loves mankind'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'a person who cannot hear':",
+  "options": [
+   "engineer",
+   "deaf",
+   "traitor",
+   "mechanic"
+  ],
+  "answer": 1,
+  "explanation": "'deaf' means 'a person who cannot hear'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'murder of a king':",
+  "options": [
+   "fugitive",
+   "author",
+   "regicide",
+   "tyrant"
+  ],
+  "answer": 2,
+  "explanation": "'regicide' means 'murder of a king'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'one who walks on foot':",
+  "options": [
+   "fugitive",
+   "pedestrian",
+   "regicide",
+   "traitor"
+  ],
+  "answer": 1,
+  "explanation": "'pedestrian' means 'one who walks on foot'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'a government by the people':",
+  "options": [
+   "antiseptic",
+   "democracy",
+   "orphan",
+   "historian"
+  ],
+  "answer": 1,
+  "explanation": "'democracy' means 'a government by the people'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'words of a departed person':",
+  "options": [
+   "editor",
+   "author",
+   "will",
+   "bank"
+  ],
+  "answer": 2,
+  "explanation": "'will' means 'words of a departed person'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'one who studies the past':",
+  "options": [
+   "historian",
+   "editor",
+   "philanthropist",
+   "regicide"
+  ],
+  "answer": 0,
+  "explanation": "'historian' means 'one who studies the past'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'a medicine that kills germs':",
+  "options": [
+   "antiseptic",
+   "regicide",
+   "bank",
+   "engineer"
+  ],
+  "answer": 0,
+  "explanation": "'antiseptic' means 'a medicine that kills germs'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'list of items of business at a meeting':",
+  "options": [
+   "anatomy",
+   "agenda",
+   "antiseptic",
+   "editor"
+  ],
+  "answer": 1,
+  "explanation": "'agenda' means 'list of items of business at a meeting'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'one who repairs machines':",
+  "options": [
+   "editor",
+   "mechanic",
+   "regicide",
+   "spectator"
+  ],
+  "answer": 1,
+  "explanation": "'mechanic' means 'one who repairs machines'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'a person who flies an aircraft':",
+  "options": [
+   "optimist",
+   "veterinarian",
+   "agenda",
+   "pilot"
+  ],
+  "answer": 3,
+  "explanation": "'pilot' means 'a person who flies an aircraft'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'study of the human body':",
+  "options": [
+   "novice",
+   "spectator",
+   "pedestrian",
+   "anatomy"
+  ],
+  "answer": 3,
+  "explanation": "'anatomy' means 'study of the human body'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "One word for 'one who eats everything':",
+  "options": [
+   "illiterate",
+   "omnivore",
+   "will",
+   "astronomer"
+  ],
+  "answer": 1,
+  "explanation": "'omnivore' means 'one who eats everything'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'child'?",
+  "options": [
+   "children",
+   "mouses",
+   "lifes",
+   "childs"
+  ],
+  "answer": 0,
+  "explanation": "The plural of 'child' is 'children'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'man'?",
+  "options": [
+   "childs",
+   "men",
+   "tooths",
+   "knives"
+  ],
+  "answer": 1,
+  "explanation": "The plural of 'man' is 'men'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'woman'?",
+  "options": [
+   "teeth",
+   "women",
+   "feet",
+   "babies"
+  ],
+  "answer": 1,
+  "explanation": "The plural of 'woman' is 'women'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'foot'?",
+  "options": [
+   "teeth",
+   "crises",
+   "geese",
+   "feet"
+  ],
+  "answer": 3,
+  "explanation": "The plural of 'foot' is 'feet'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'tooth'?",
+  "options": [
+   "teeth",
+   "cities",
+   "feet",
+   "crises"
+  ],
+  "answer": 0,
+  "explanation": "The plural of 'tooth' is 'teeth'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'mouse'?",
+  "options": [
+   "mice",
+   "women",
+   "lifes",
+   "leafs"
+  ],
+  "answer": 0,
+  "explanation": "The plural of 'mouse' is 'mice'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'goose'?",
+  "options": [
+   "knives",
+   "geese",
+   "cities",
+   "men"
+  ],
+  "answer": 1,
+  "explanation": "The plural of 'goose' is 'geese'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'ox'?",
+  "options": [
+   "potatoes",
+   "mouses",
+   "oxen",
+   "gooses"
+  ],
+  "answer": 2,
+  "explanation": "The plural of 'ox' is 'oxen'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'leaf'?",
+  "options": [
+   "leaves",
+   "cacti",
+   "leafs",
+   "babies"
+  ],
+  "answer": 0,
+  "explanation": "The plural of 'leaf' is 'leaves'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'knife'?",
+  "options": [
+   "children",
+   "foots",
+   "knives",
+   "leafs"
+  ],
+  "answer": 2,
+  "explanation": "The plural of 'knife' is 'knives'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'life'?",
+  "options": [
+   "lives",
+   "cities",
+   "mans",
+   "citys"
+  ],
+  "answer": 0,
+  "explanation": "The plural of 'life' is 'lives'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'potato'?",
+  "options": [
+   "feet",
+   "cacti",
+   "potatoes",
+   "geese"
+  ],
+  "answer": 2,
+  "explanation": "The plural of 'potato' is 'potatoes'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'city'?",
+  "options": [
+   "cities",
+   "gooses",
+   "mice",
+   "tooths"
+  ],
+  "answer": 0,
+  "explanation": "The plural of 'city' is 'cities'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'baby'?",
+  "options": [
+   "cities",
+   "children",
+   "mouses",
+   "babies"
+  ],
+  "answer": 3,
+  "explanation": "The plural of 'baby' is 'babies'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'datum'?",
+  "options": [
+   "leafs",
+   "geese",
+   "data",
+   "foots"
+  ],
+  "answer": 2,
+  "explanation": "The plural of 'datum' is 'data'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'crisis'?",
+  "options": [
+   "cacti",
+   "knives",
+   "lives",
+   "crises"
+  ],
+  "answer": 3,
+  "explanation": "The plural of 'crisis' is 'crises'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "What is the plural of 'cactus'?",
+  "options": [
+   "mans",
+   "foots",
+   "cacti",
+   "gooses"
+  ],
+  "answer": 2,
+  "explanation": "The plural of 'cactus' is 'cacti'.",
+  "difficulty": 1,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Fill in the blank: He has been living here ___ 2015.",
+  "options": [
+   "for",
+   "at",
+   "since",
+   "in"
+  ],
+  "answer": 2,
+  "explanation": "The correct preposition is 'since'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Fill in the blank: She is good ___ mathematics.",
+  "options": [
+   "by",
+   "into",
+   "with",
+   "at"
+  ],
+  "answer": 3,
+  "explanation": "The correct preposition is 'at'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Fill in the blank: The book is ___ the table.",
+  "options": [
+   "at",
+   "with",
+   "since",
+   "on"
+  ],
+  "answer": 3,
+  "explanation": "The correct preposition is 'on'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Fill in the blank: He is afraid ___ dogs.",
+  "options": [
+   "with",
+   "at",
+   "from",
+   "of"
+  ],
+  "answer": 3,
+  "explanation": "The correct preposition is 'of'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Fill in the blank: They arrived ___ the airport.",
+  "options": [
+   "by",
+   "into",
+   "of",
+   "at"
+  ],
+  "answer": 3,
+  "explanation": "The correct preposition is 'at'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Fill in the blank: I will meet you ___ Monday.",
+  "options": [
+   "with",
+   "on",
+   "into",
+   "for"
+  ],
+  "answer": 1,
+  "explanation": "The correct preposition is 'on'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Fill in the blank: She is fond ___ music.",
+  "options": [
+   "at",
+   "into",
+   "since",
+   "of"
+  ],
+  "answer": 3,
+  "explanation": "The correct preposition is 'of'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Fill in the blank: Divide this ___ two parts.",
+  "options": [
+   "into",
+   "on",
+   "of",
+   "across"
+  ],
+  "answer": 0,
+  "explanation": "The correct preposition is 'into'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Fill in the blank: He succeeded ___ his efforts.",
+  "options": [
+   "from",
+   "in",
+   "on",
+   "since"
+  ],
+  "answer": 1,
+  "explanation": "The correct preposition is 'in'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Fill in the blank: The train is ___ time.",
+  "options": [
+   "by",
+   "on",
+   "with",
+   "in"
+  ],
+  "answer": 1,
+  "explanation": "The correct preposition is 'on'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Fill in the blank: He jumped ___ the river.",
+  "options": [
+   "by",
+   "into",
+   "on",
+   "since"
+  ],
+  "answer": 1,
+  "explanation": "The correct preposition is 'into'.",
+  "difficulty": 2,
+  "source": "generated"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Fill in the blank: Walk ___ the road carefully.",
+  "options": [
+   "into",
+   "with",
+   "across",
+   "for"
+  ],
+  "answer": 2,
+  "explanation": "The correct preposition is 'across'.",
+  "difficulty": 2,
+  "source": "generated"
+ }
+]

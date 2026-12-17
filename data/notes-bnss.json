@@ -1,0 +1,182 @@
+[
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Which of the following correctly distinguishes between bailable and non-bailable offences under the Sanhita?",
+  "options": [
+   "Only the court can grant bail in bailable offences.",
+   "All offences in the First Schedule are bailable.",
+   "Non-bailable offences are those not shown as bailable in the First Schedule or by any other law.",
+   "Police can arrest without warrant only in bailable offences."
+  ],
+  "answer": 2,
+  "explanation": "From BNSS 2023 (new criminal code).",
+  "difficulty": 3,
+  "year": null,
+  "source": "pyq-notes"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Under the definition of \"complaint\" in the Sanhita, which of the following scenarios would be treated as a complaint? 1.An FIR registered by the police for a cognizable offence. 2.A report by a police officer disclosing a non-cognizable offence after investigation. 3.An oral allegation to a Magistrate about an unknown offender committing an offence. 4.A charge-sheet filed by the police for a non-cognizable offence. Select the correct answer:",
+  "options": [
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2, and 3 only",
+   "2, 3, and 4 only"
+  ],
+  "answer": 1,
+  "explanation": "From BNSS 2023 (new criminal code).",
+  "difficulty": 3,
+  "year": null,
+  "source": "pyq-notes"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "\"Summons-case\" and \"warrant-case\" under the Sanhita are primarily differentiated based on:",
+  "options": [
+   "Whether the case is cognizable or non-cognizable",
+   "Whether the offence is bailable or non-bailable",
+   "The maximum punishment prescribed for the offence",
+   "The rank of the Magistrate conducting the trial"
+  ],
+  "answer": 2,
+  "explanation": "From BNSS 2023 (new criminal code).",
+  "difficulty": 3,
+  "year": null,
+  "source": "pyq-notes"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Which of the following situations falls under the duty to assist under Section 31? 1.Helping to arrest someone the police are authorised to arrest. 2.Assisting in the prevention of an injury to private property. 3.Assisting in suppressing a breach of the peace. 4.Preventing injury to public property.",
+  "options": [
+   "1, 3, 4 only",
+   "1, 2, 3 only",
+   "1, 3 only",
+   "1, 2, 3, 4"
+  ],
+  "answer": 0,
+  "explanation": "From BNSS 2023 (new criminal code).",
+  "difficulty": 3,
+  "year": null,
+  "source": "pyq-notes"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "In Section 34, which of the following must be reported by every village resident to the nearest Magistrate or police station? 1.Permanent residence of a notorious receiver of stolen property. 2.Intention to commit a bailable offence. 3.Discovery of a corpse in suspicious circumstances. 4.Occurrence of a non-bailable offence in the village.",
+  "options": [
+   "1, 3, 4 only",
+   "1, 2, 3, 4",
+   "1, 3 only",
+   "1, 3 only if the person is a panchayat member"
+  ],
+  "answer": 0,
+  "explanation": "From BNSS 2023 (new criminal code).",
+  "difficulty": 3,
+  "year": null,
+  "source": "pyq-notes"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Consider the statements 1.A proclaimed offender under Section 34 includes persons proclaimed in other parts of India where the Sanhita does not extend. 2.Such proclamation is relevant only if the act would be punishable with at least 10 years imprisonment, life imprisonment, or death under the Sanhita.",
+  "options": [
+   "Statement 1 is true and 2 is false",
+   "Statement 1 is false and 2 is true",
+   "Both statements are true",
+   "Both statements are false"
+  ],
+  "answer": 2,
+  "explanation": "From BNSS 2023 (new criminal code).",
+  "difficulty": 3,
+  "year": null,
+  "source": "pyq-notes"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Consider the statements 1.Under Section 39, a police officer may arrest for a non-cognizable offence without a warrant solely to ascertain identity. 2.If the true name and address cannot be ascertained within 48 hours, the person must be forwarded to the nearest Magistrate.",
+  "options": [
+   "Statement 1 is true and 2 is false",
+   "Statement 1 is false and 2 is true",
+   "Both statements are true",
+   "Both statements are false"
+  ],
+  "answer": 0,
+  "explanation": "From BNSS 2023 (new criminal code).",
+  "difficulty": 3,
+  "year": null,
+  "source": "pyq-notes"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Handcuffs may be used at the time of arrest or court production if the accused is: 1.A habitual or repeat offender. 2.Accused of murder, rape, or acid attack. 3.Accused of counterfeiting currency notes. 4.Accused of any offence punishable with less than 3 years imprisonment.",
+  "options": [
+   "1, 2, 3 only",
+   "1 and 4 only",
+   "2 and 4 only",
+   "All of the above"
+  ],
+  "answer": 0,
+  "explanation": "From BNSS 2023 (new criminal code).",
+  "difficulty": 3,
+  "year": null,
+  "source": "pyq-notes"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "When a police station in-charge directs a subordinate to arrest someone without warrant under Section 55: 1.The order must be in writing. 2.The subordinate must inform the accused of the substance of the order. 3.The accused has no right to see the written order. 4.The accused may demand to see the order. Which is correct?",
+  "options": [
+   "1, 2, and 4 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "All four"
+  ],
+  "answer": 0,
+  "explanation": "From BNSS 2023 (new criminal code).",
+  "difficulty": 3,
+  "year": null,
+  "source": "pyq-notes"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Under Section 43(4), deadly force during arrest is prohibited unless:",
+  "options": [
+   "The accused is armed with any weapon.",
+   "The accused is escaping custody.",
+   "The accused is charged with an offence punishable with death or imprisonment for life.",
+   "The accused is resisting arrest."
+  ],
+  "answer": 2,
+  "explanation": "From BNSS 2023 (new criminal code).",
+  "difficulty": 3,
+  "year": null,
+  "source": "pyq-notes"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Section 66 permits leaving a summons with an adult family member when the person cannot be found, but:",
+  "options": [
+   "This includes domestic servants if they live in the same house.",
+   "This excludes servants even if residing in the house.",
+   "This is valid only if the family member is above 21 years of age.",
+   "This is valid without the requirement of due diligence first."
+  ],
+  "answer": 1,
+  "explanation": "From BNSS 2023 (new criminal code).",
+  "difficulty": 3,
+  "year": null,
+  "source": "pyq-notes"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "As per Section 79, a warrant of arrest:",
+  "options": [
+   "Is valid only within the issuing district.",
+   "Can be executed anywhere in the issuing State.",
+   "May be executed anywhere in India.",
+   "Is only valid in the police station’s limits."
+  ],
+  "answer": 2,
+  "explanation": "From BNSS 2023 (new criminal code).",
+  "difficulty": 3,
+  "year": null,
+  "source": "pyq-notes"
+ }
+]

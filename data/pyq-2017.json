@@ -1,0 +1,1307 @@
+[
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "Complete the sequence 125, 216, 343, . . .",
+  "options": [
+   "434",
+   "433",
+   "512",
+   "524"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "Which word does not belong with the others ? Meter, Inch, Ounce, Yard",
+  "options": [
+   "Meter",
+   "Yard",
+   "Inch",
+   "Ounce"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "There is a relationship between two terms on the left side of sign (: :). The same relationship exists between the two terms on the right of the sign (: :) of which one is missing ? Find the missing one. ACCF : ABCJ : : ? : PQRY",
+  "options": [
+   "PRRU",
+   "PSSV",
+   "PQQU",
+   "PQRS"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "Alex is son of Sam. Sam is husband of Susan. Susan is daughter-in-law of Annie and John is son of Annie. Then what is the relationship of Alex with John ?",
+  "options": [
+   "Cousin",
+   "Nephew",
+   "Brother",
+   "Grandson"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "If (a + b)2 = 10 and (a  b)2 = 4 then what is a2 + b2 ?",
+  "options": [
+   "6",
+   "3",
+   "14",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "Man is to Boy as Tree is to",
+  "options": [
+   "Leaf",
+   "Seed",
+   "Sapling",
+   "Branch"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "A boy starts from his home. After walking 10 km towards north he turns right and walks for 5 km. Again he turns right and walks for 15 km. In which direction is he from his home",
+  "options": [
+   "South-East",
+   "South-West",
+   "North-East",
+   "North-West"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "General Science",
+  "q": "The nucleus of atom consists of",
+  "options": [
+   "electrons and neutrons",
+   "electrons and protons",
+   "protons and neutrons",
+   "all of the above"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "The number of moles of solute present in 1 kg of solvent is called its",
+  "options": [
+   "molality",
+   "molarity",
+   "normality",
+   "formality"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "Aqua regia is",
+  "options": [
+   "1 : 3 con. HNO3 and con. HCl",
+   "1 : 2 con. HNO3 and con. HCl",
+   "3 : 1 con. HNO and con. HCl",
+   "2 : 1 con. HNO3 and con. HCl 3"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "In the lac-operon system beta galactosidase is coded by",
+  "options": [
+   "a gene",
+   "bi gene",
+   "x gene",
+   "z gene"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Which period of menstrual cycle is called risky period of conception ? rd th",
+  "options": [
+   "3 to 7 day",
+   "7th to 13th day",
+   "10th to 17th day",
+   "15th to 25th day"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "Which of the following is not a vestigial structure in homo sapiens ? rd",
+  "options": [
+   "3 molar",
+   "epiglottis",
+   "plica semilunaris",
+   "pyramidalis muscles"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "General Science",
+  "q": "The unit of focal power of lense is",
+  "options": [
+   "Watt",
+   "Horse power",
+   "Dioptre",
+   "Candella"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "General Science",
+  "q": "The best material for solar cell among the following is",
+  "options": [
+   "Ge",
+   "CdSe",
+   "GaAF",
+   "CdS"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Geography",
+  "q": "The class of fungi known as Imperfect fungi",
+  "options": [
+   "ascomycetes",
+   "phycomycetes",
+   "duteromycetes",
+   "bascidiomycetes"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Identify the substage of meiosis, in which crossing over is occurring",
+  "options": [
+   "leptotine",
+   "zygotene",
+   "pachytene",
+   "diplotene"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Who is the present Director General of UNESCO ?",
+  "options": [
+   "Margaret Chan",
+   "Irina Bokova",
+   "Jim Young Kim",
+   "Jens Stolten Berg"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "Which country will host the under 17 Football World Cup of 2017 ?",
+  "options": [
+   "Brazil",
+   "Sri Lanka",
+   "India",
+   "New Zealand"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "September 16 is observed as",
+  "options": [
+   "International Day for the Preservation of Ozone",
+   "International Day of Democracy",
+   "International Day of Peace",
+   "International Day of Charity"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian History",
+  "q": "Mahabaleswar sail got Saraswathi Samman in 2016 for his book",
+  "options": [
+   "Hawthan",
+   "The Golden House",
+   "Brothers",
+   "Age of Anger"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Geography",
+  "q": "The Sardar Sarovar Dam which is inaugurated recently is in __________ Indian State.",
+  "options": [
+   "Karnataka",
+   "Goa",
+   "Gujarat",
+   "Rajastan"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Name the present Defence Minister of India",
+  "options": [
+   "Dr. Harsh Vardhan",
+   "Sushma Swaraj",
+   "Uma Bharathi",
+   "Nirmala Sitharaman"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Who is the Vice-Chairman of NITI AYOG ?",
+  "options": [
+   "Dr. Vinod Paul",
+   "Dr. Rajiv Kumar",
+   "Rajiv Bonsal",
+   "Prasoor Joshi"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "The 9th edition of BRICS Summit is held at",
+  "options": [
+   "Thimpu",
+   "Karachi",
+   "Delhi",
+   "Xiamen"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "Who among the following is a winner of Nobel Prize for medicine of 2017 ?",
+  "options": [
+   "Michael Rosbash",
+   "Hassan Rouhari",
+   "Peter Thomson",
+   "Paul Kagame"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Name the recently Elected President of Singapore who is also the First Female President of Singapore.",
+  "options": [
+   "Angelena Merkel",
+   "Eman Abdul Atti",
+   "Halimah Yacob",
+   "Ruth Katherina Martha Plau"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian History",
+  "q": "Who was the Registrar General and Census Commissioner of India for 2011 Census ?",
+  "options": [
+   "C.Chandramauli",
+   "T.N.Sheshan",
+   "C.Sukumar Sen",
+   "Vinod Mehta"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Geography",
+  "q": "Which river was known as the sorrow of Bengal ?",
+  "options": [
+   "Hoohly",
+   "Padma",
+   "Jalangi",
+   "Damodar"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Geography",
+  "q": "Which is the first State in India to set up a Happiness Department ?",
+  "options": [
+   "Uttar Pradesh",
+   "Madhya Pradesh",
+   "Haryana",
+   "West Bengal"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Geography",
+  "q": "In which State the famous Ajanta Caves are located ?",
+  "options": [
+   "Madhya Pradesh",
+   "Rajastan",
+   "Maharashtra",
+   "Gujarat"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "Who is the CEO of NITI Aayog ?",
+  "options": [
+   "V.K. Saraswat",
+   "Amitabh Kanth",
+   "Ramesh Chand",
+   "Vivek Debroy"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian History",
+  "q": "Who was the First Viceroy of British India ?",
+  "options": [
+   "Lord Rippon",
+   "Lord Dalhousie",
+   "Lord Canning",
+   "Lord Curzon"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "Name the Prime Minister who announced the Communal Award in August 1932.",
+  "options": [
+   "Harold Macmillian",
+   "Winston Churchill",
+   "Clement Attlee",
+   "Ramsay Mac Donald"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Who remained as President of Indian National Congress from 1940 to 1945 ?",
+  "options": [
+   "Maulana Abdul Kalam Azad",
+   "Dr. Rajendra Prasad",
+   "J.B.Kripalani",
+   "Subhash Chandra Bose"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian History",
+  "q": "Who gave the slogan go back to the Vedas ?",
+  "options": [
+   "Raja Ram Mohan Roy",
+   "Swami Vivekananda",
+   "Swami Dayananda Saraswathi",
+   "Mrs. Annie Basant"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian History",
+  "q": "Who was the author of Tuhfat-ul-Muwah-hidin (Gift to Monotheists) ?",
+  "options": [
+   "Sir Syed Ahammed Khan",
+   "Raja Ram Mohan Roy",
+   "Swami Vivekananda",
+   "Maulana Abdul Kalam Azad"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Geography",
+  "q": "On the banks of which river, Kalady, the birth place of Sankaracharya is situated ?",
+  "options": [
+   "Bharatappuzha",
+   "Periyar",
+   "Pamba",
+   "Korappuzha"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Kerala History",
+  "q": "Which is the First National Park in Kerala ?",
+  "options": [
+   "Iravikulam",
+   "Silent Valley",
+   "Mathikettan",
+   "Periyar"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Kerala History",
+  "q": "Which District in Kerala shares its borders with both Karnataka and Tamil Nadu ?",
+  "options": [
+   "Palakkad",
+   "Kannur",
+   "Kozhikode",
+   "Wayanad"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Kerala History",
+  "q": "Which is the smallest District in Kerala ?",
+  "options": [
+   "Kasaragod",
+   "Pathanamthitta",
+   "Alappuzha",
+   "Eranakulam"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian History",
+  "q": "Which was the earliest European fort to be built in India ?",
+  "options": [
+   "Fort William",
+   "Fort St. George",
+   "Fort Angelo",
+   "Fort Manuel"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Kerala Renaissance",
+  "q": "Who said Whatever may be the religion, it is enough if man becomes good ?",
+  "options": [
+   "Sri Narayana Guru",
+   "V.T.Bhattatirippad",
+   "Ayyankali",
+   "K.Kelappan"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Kerala Renaissance",
+  "q": "Who was the founder of Yoga Kshema Sabha ?",
+  "options": [
+   "Vagbhatananda",
+   "Brahmananda Sivayogi",
+   "V.T. Bhattatirippad",
+   "Ayya Guru"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Kerala History",
+  "q": "Who was the first lower castes representative in Travancore Legislative Assembly ?",
+  "options": [
+   "Sri Narayana Guru",
+   "Ayyankali",
+   "A.Ayyappan",
+   "Dr. Palpu"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Kerala Renaissance",
+  "q": "Which event was hailed by Gandhiji as a Miracle of modern times ?",
+  "options": [
+   "Vaikkom Satyagraha",
+   "Aruvippuram Pratishta",
+   "Guruvayur Satyagraha",
+   "Temple Entry Proclamation"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Kerala Renaissance",
+  "q": "Who was the editor of Mitavadi published from Calicut ?",
+  "options": [
+   "C. Krishnan",
+   "T.K. Madhavan",
+   "K. Kelappan",
+   "Ramakrishna Pillai"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "This preamble embodies what is the desire of every member of the House that this Constitution should have its root, its authority, its sovereignty from the people. Who said this on the floor of Constituent Assembly in 1949 ?",
+  "options": [
+   "Jawaharlal Nehru",
+   "Dr. Rajendra Prasad",
+   "Dr. B.R. Ambedkar",
+   "Rajagopalachari"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "In which case the Supreme Court of India introduced the concept of Basic Structure of the Constitution ?",
+  "options": [
+   "Kesavananda Bharati V State of Kerala",
+   "Minervamill V Union of India",
+   "Karimbil Kunhi Konan V State of Kerala",
+   "Golaknath V State of Punjab"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "The Union Legislature in India consists of",
+  "options": [
+   "Rajya Sabha and Lok Sabha",
+   "Rajya Sabha, Lok Sabha and Council of Ministers",
+   "Rajya Sabha, Lok Sabha and Vice President",
+   "Rajya Sabha, Lok Sabha and the President"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "As per Article 148 of the Indian Constitution the financial watch dog of the Parliament in matters of exercising vigilance over the expenditure of public money sanctioned is",
+  "options": [
+   "Chairman, Public Accounts Committee",
+   "Comptroller and Auditor General",
+   "Chairman, Finance Commission",
+   "Union Finance Minister"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Who called the Indian Constitution as Lawyers Paradise ?",
+  "options": [
+   "Prof. Granville Austin",
+   "Prof. Albert Venn Dicey",
+   "Sir Ivor Jennings",
+   "Dr. K.M. Munshi"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Who described Directive Principles of State Policy as a manifesto of aims and aspirations ?",
+  "options": [
+   "Prof. K.C. Wheare",
+   "Prof. K.T. Shah",
+   "B.N. Rau",
+   "K.M. Panikar"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Which Article of the Indian Constitution grants immunity to all laws included in IX Schedule ?",
+  "options": [
+   "Article 30A",
+   "Article 31B",
+   "Article 43B",
+   "Article 31D"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Governor has no function to which he is required to exercise either his discretion or his individual judgement. According to the principles of the Constitution, he is required to follow the advice of his Ministry in all matters . . . . then it seems to me that the question whether he is elected or appointed is a wholly immaterial one who said this ?",
+  "options": [
+   "K.M.Munshi",
+   "Shri. Alladi Krishnaswami Ayyar",
+   "Shri.Gopalswami Ayyangar",
+   "Dr.B.R. Ambedkar"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Which one of the following body is not a Constitutional one ?",
+  "options": [
+   "National Human Right Commission",
+   "Union Public Service Commission",
+   "Finance Commission",
+   "Election Commission"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Who is the Chairman of Human Rights Commission of India ?",
+  "options": [
+   "Justice Kurian Joseph",
+   "Justice Cyriac Joseph",
+   "Justice K.G.Balakrishnan",
+   "Justice H.L.Dattu"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian History",
+  "q": "This is my book, ______ is on the table.",
+  "options": [
+   "yours",
+   "yours",
+   "your",
+   "yours"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Some people do not like ______ milk.",
+  "options": [
+   "an",
+   "a",
+   "the",
+   "no article"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Select the antonym for the italicised word in the sentence. The proposal got the concurrence from the UGC within a short period.",
+  "options": [
+   "opposition",
+   "disapproval",
+   "denunciation",
+   "discourage"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the correct one word for the phrase given below : Play games of chance for money, especially for high stakes",
+  "options": [
+   "gamble",
+   "casino",
+   "variegate",
+   "usury"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "How many newspapers do you subscribe _______ ?",
+  "options": [
+   "to",
+   "for",
+   "with",
+   "in"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Geography",
+  "q": "We all look forward to ________ a picnic in the park.",
+  "options": [
+   "have",
+   "have had",
+   "having",
+   "be having"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "She seldom phones me, ____ ?",
+  "options": [
+   "isnt she ?",
+   "does she ?",
+   "is she ?",
+   "doesnt she ?"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Rani is the _________ of all the girls in the school.",
+  "options": [
+   "taller",
+   "tall",
+   "tallest",
+   "more tall"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Sheena _________ visit her uncle when he was here.",
+  "options": [
+   "will",
+   "ought to",
+   "can",
+   "used to"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Choose the correct sentence.",
+  "options": [
+   "The one thing about tolerating artists is disturbed while working.",
+   "The one thing that artists cant tolerate is being disturbed while at work.",
+   "Tolerating artists while working is a disturbing thing.",
+   "The one thing that artists dont tolerate is being disturbed while working."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "Sthreesakthi is the web portal of",
+  "options": [
+   "Vanitha Commission",
+   "Abhayam",
+   "Kudumbasree",
+   "National Commission for Women"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "Educational qualification to be eligible for Pradhan Manthri Rozgar Yojana is",
+  "options": [
+   "Matriculation or ITI",
+   "Graduation in Technology",
+   "Any degree",
+   "8th standard"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "Which of the following Schemes are amalgamated in Sampoorna Grameen Rozgar Yojana ?",
+  "options": [
+   "IRDP + TRYSEM",
+   "SGSY + SJSRY",
+   "EAS + JGSY",
+   "None of these"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "Which of the following come under the community structure for the rural side under the Kudumbasree Scheme ?",
+  "options": [
+   "Neighbourhood groups",
+   "Area Development Societies",
+   "Community",
+   "All the above"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "The Scheme of Swavalamban related to",
+  "options": [
+   "Women Security",
+   "Unorganized Sector",
+   "Food Security",
+   "Child Development"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "HRIDAY (Heritage City Development and Augmentation Yojana) was launched on",
+  "options": [
+   "21 January 2015",
+   "24 May 2016",
+   "22 January 2015",
+   "25 September 2001"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "Beti Bachao Beti Padhao Scheme was launched by Indian Government in",
+  "options": [
+   "2016",
+   "2015",
+   "2014",
+   "2000"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "What was the annual requirement of food grains for Antyodaya families ?",
+  "options": [
+   "30 lakh tones",
+   "35 lakh tones",
+   "40 lakh tones",
+   "45 lakh tones"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "The main objective of the Mahila Samrithi Yojana was to empower the",
+  "options": [
+   "Urban Women",
+   "Rural Women",
+   "Tribal Women",
+   "Uneducated"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "The main goal of the Swatch Bharath Abhiyan is to clean India by",
+  "options": [
+   "2020",
+   "2022",
+   "2019",
+   "2018"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "IT & Cyber Law",
+  "q": "Which of the following is not an operating system ?",
+  "options": [
+   "Microsoft Windows",
+   "Linux",
+   "Gimp",
+   "DOS"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "IT & Cyber Law",
+  "q": "Who among the following is the founder of World Wide Web Consortium ?",
+  "options": [
+   "Alan Turing",
+   "Larry Page",
+   "Bill Gates",
+   "Tim Berners-Lee"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "IT & Cyber Law",
+  "q": "1,024 Megabytes is equivalent to",
+  "options": [
+   "1 Gigabyte",
+   "1 Terabyte",
+   "1 Kilobyte",
+   "1 Petabyte"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "IT & Cyber Law",
+  "q": "Who among the following founded The Free Software Foundation ?",
+  "options": [
+   "Richard Stallman",
+   "Linus Torvalds",
+   "Dennis Ritchie",
+   "Donald E Knuth"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "IT & Cyber Law",
+  "q": "Which one of the following is the fastest memory inside a computer ?",
+  "options": [
+   "Cache memory",
+   "RAM",
+   "Secondary memory",
+   "Register memory"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "IT & Cyber Law",
+  "q": "Which of the following is not an input device of a computer system ?",
+  "options": [
+   "Keyboard",
+   "Mouse",
+   "Printer",
+   "Microphone"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Which among the following is the agency designated to respond to incidents related to computer security in India as part of the Information Technology (Amendment) Act, 2008 ?",
+  "options": [
+   "CERT-In",
+   "NCB",
+   "NIA",
+   "CBI"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "General Science",
+  "q": "Which of the following is used as a language for designing web pages ?",
+  "options": [
+   "HTTP",
+   "HTML",
+   "SSL",
+   "SMTP"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "In binary number system, decimal number 16 is represented as ____",
+  "options": [
+   "01011",
+   "01111",
+   "11111",
+   "10000"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ },
+ {
+  "topic": "Kerala Renaissance",
+  "q": "The parent company of Google founded in 2015 by the owners of Google is",
+  "options": [
+   "Amazon",
+   "Alphabet Inc.",
+   "Netflix",
+   "SAP _______________ Space for Rough Work Space for Rough Work"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 2,
+  "year": 2017,
+  "source": "pyq"
+ }
+]

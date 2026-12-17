@@ -1,0 +1,11 @@
+{
+  "name": "si-psc-prep",
+  "version": "1.0.0",
+  "description": "Lightweight PWA for Kerala PSC Sub Inspector exam prep (Supabase + GitHub Pages).",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "seed": "node scripts/build-seed.cjs",
+    "serve": "npx serve ."
+  }
+}

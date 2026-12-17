@@ -1,0 +1,1170 @@
+[
+ {
+  "topic": "Kerala History",
+  "q": "Who wrote Unniyadi Charitham?",
+  "options": [
+   "Rayarambilla",
+   "Damodara Chakkyar",
+   "Kerala Varma",
+   "Appan thampuran"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Who started the journal Bahishkrit Bharat?",
+  "options": [
+   "B.R. Ambedkar",
+   "Karsondas Mulji",
+   "Bhan Daji",
+   "Jotiba Phule"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "What was the main slogan of the Bolsheviks during the revolution?",
+  "options": [
+   "Liberty Equality Fraternity",
+   "Workers of the world",
+   "Peace, Land and Bread",
+   "Down with the Tsar"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "The National Security Guard (NSG) works under which union ministry?",
+  "options": [
+   "Ministry of commerce and industry",
+   "Ministry of home affairs",
+   "Ministry of culture",
+   "Ministry of communications"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "General Science",
+  "q": "Doldrums, region characterized by calm air movements, is found in which of the following pressure belts?",
+  "options": [
+   "Subtropical high-pressure belt",
+   "Equatorial low-pressure belt",
+   "Subpolar low-pressure belt",
+   "Polar high-pressure belt"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Consider the following rivers (I) Sharavati (II) Tapi (III) Narmada (IV) Vaigai Select the rivers that flow in a rift valley:",
+  "options": [
+   "(I) and (III)",
+   "(II) and (III)",
+   "(I) and (II)",
+   "(III) and (IV)"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Which among the following is the oldest irrigation project in Kerala?",
+  "options": [
+   "Malampuzha irrigation project",
+   "Pothundi project",
+   "Peechi irrigation project",
+   "Neyyar irrigation project A"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "Which of the following space mission brought Indian astronaut Shubhanshu Shukla to the International Space Station?",
+  "options": [
+   "Gaganyaan - 4",
+   "Artemis mission - 2",
+   "Axiom mission - 4",
+   "Blue Origin NS - 18"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Disaster Management",
+  "q": "Which of the following is not a correct match of Five-Year Plan and its objective?",
+  "options": [
+   "Tenth Plan — Faster and More Inclusive Growth",
+   "Eighth Plan — Economic reforms and stabilization",
+   "Twelfth Plan — Faster, Sustainable and More Inclusive Growth",
+   "Ninth Plan — Growth with Social Justice and Equality"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Economy & Schemes",
+  "q": "Which of the following correctly differentiates the role of NITI Aayog from that of the erstwhile Planning Commission?",
+  "options": [
+   "NITI Aayog retains the power to allocate funds to states, unlike the Planning Commission",
+   "NITI Aayog follows a bottom-up approach to planning with emphasis on cooperative federalism, while the Planning Commission followed a top-down model",
+   "NITI Aayog prepares Five-Year Plans for the economy, while the Planning Commission only gave policy advice",
+   "NITI Aayog is a constitutional body, while the Planning Commission was a statutory body"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "Each question is provided with four choices",
+  "options": [
+   ",",
+   ",",
+   "And",
+   "Having one correct answer. Choose the correct answer and darken the bubble corresponding to the question number using Blue or Black Ball-Point Pen in the OMR Answer Sheet."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Geography",
+  "q": "Which of the following states benefited the most during the initial phase of the Green Revolution in India?",
+  "options": [
+   "Bihar and Odisha",
+   "Punjab and Haryana",
+   "West Bengal and Assam",
+   "Rajasthan and Madhya Pradesh A"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Disaster Management",
+  "q": "Kerala’s approach to disaster management reflects a multi-tiered institutional structure and integration with developmental planning. Consider the following table showing administrative bodies and their roles: Authority Role in Disaster Management (i) State Disaster Management Authority (1) Final authority for sanctioning (SDM",
+  "options": [
+   "District-level response plans (ii) District Disaster Management Authority (2) Headed by the District Collector (DDMA) and implements local strategies (iii) Local Self-Government Institutions (3) Coordinate with central forces (LSGIs) for rescue operations (iv) State Planning Board (4) Mainstreams disaster risk reduction into state planning Which of the following is the correct match of authorities with their roles? (A) (i)-(2), (ii)-(3), (iii)-(4), (iv)-(1)",
+   "(i)-(1), (ii)-(2), (iii)-(3), (iv)-(4)",
+   "(i)-(1), (ii)-(2), (iii)-(4), (iv)-(3)",
+   "(i)-(4), (ii)-(2), (iii)-(3), (iv)-(1) A"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala History",
+  "q": "Which of the following best explains why the implementation of Land Reforms in Kerala succeeded in altering the agrarian structure, yet failed to generate proportionate rural industrialisation or employment growth?",
+  "options": [
+   "The Land Reforms were legally weak and lacked proper enforcement mechanisms.",
+   "The redistribution of land was limited to barren, non-cultivable holdings",
+   "Land Reforms removed absentee landlordism but failed to integrate with a long-term rural economic strategy",
+   "The high literacy rate in rural areas led to large-scale migration, making local development unfeasible"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "General Science",
+  "q": "Consider the following table with vitamins and their deficiency diseases Vitamins Deficiency diseases (i) Thiamine (1) Rickets (ii) Calciferol (2) Scurvy (iii) Retinol (3) Beriberi (iv) Vitamin C (4) Pellagra (v) Niacinamide (5) Nyctalopia Which of the following combinations given below is Correct?",
+  "options": [
+   "(i)-(3), (ii)-(1), (iii)-(5), (iv)-(2), (v)-(4)",
+   "(i)-(5), (ii)-(2), (iii)-(3), (iv)-(1), (v)-(4)",
+   "(i)-(4), (ii)-(2), (iii)-(1), (iv)-(5), (v)-(3)",
+   "(i)-(3), (ii)-(5), (iii)-(4), (iv)-(2), (v)-(1) A"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Consider the following statements regarding amino acids I. Leucine, Isoleucine and Valine are non-essential amino acids II. Glycine is the smallest amino acid III. Cystine and Methionine are sulphur containing amino acids Which of the above statements is/are Correct?",
+  "options": [
+   "I only",
+   "II and III only",
+   "I and III only",
+   "All of the above"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Disaster Management",
+  "q": "Kala-azar disease caused by",
+  "options": [
+   "Salmonella typhimurium",
+   "Varicella zoster",
+   "Flavivirus",
+   "Leishmania donovani"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Which of the following statement/s is/are True? I. Nayanamritham 2.0 is an AI powered eye screening initiative of Kerala government. II. This is the first government AI assisted screening programme to identify diseases like glaucoma, diabetic retinopathy and age-related macular degeneration. III. Nayanamritham 2.0 enhancing convenience, efficiency and cost-effectiveness by incorporating Remidio’s AI technology into the healthcare system.",
+  "options": [
+   "I and II only",
+   "I only",
+   "I and III only",
+   "All of the above A"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "What is the largest number not in the form 5x + 8 y , where x and y are non negative integers?",
+  "options": [
+   "14",
+   "37",
+   "27",
+   "No such number exist"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "A can finish a work in 10 days. B can finish the same work in 15 days. B starts the work for 5 days and then A completes the work. How many days did A work?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "A train 150 m long is running at a speed of 72 km/h. How long will it take to cross a man running at 6 km/h in the same direction?",
+  "options": [
+   "8.2 sec",
+   "9 sec",
+   "8.7 sec",
+   "7.7 sec"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Two towns A and B are 120 km apart. A car starts from A towards B at 55 km/h. At the same time another car starts from B towards A at 45 km/h. When will they meet?",
+  "options": [
+   "70 min",
+   "72 min",
+   "83 min",
+   "85 min"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "O n (GP) n t 21 u a 216 u a e ?",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "2 A"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "Find the odd one out:",
+  "options": [
+   "36",
+   "49",
+   "64",
+   "81"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "If LION is coded as PNKQ, what will be the code of TIGER?",
+  "options": [
+   "VNTGI",
+   "VKTGI",
+   "TVKIG",
+   "GKITN"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "English Grammar",
+  "q": "LION : Carnivore : : COW :",
+  "options": [
+   "Mammal",
+   "Omnivore",
+   "Herbivore",
+   "Reptile"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "At 3.45 AM what is the angle (in degree measurement) between hour needle and minute needle in an ordinary clock?",
+  "options": [
+   "157.5",
+   "180",
+   "156.5",
+   "167.5"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "What is the remainder when 17103 is divided by 5?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Human Rights & Legislation",
+  "q": "Whoever entices a child out of the keeping of _________ without the consent, is said to have caused kidnapping.",
+  "options": [
+   "Father",
+   "Mother",
+   "Parents",
+   "Lawful Guardian"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Which of the following is not an element of offence of trafficking in person?",
+  "options": [
+   "Exploitation",
+   "Consent",
+   "Abuse of power",
+   "Use of threats A"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Defence of insanity can be granted when it is proved that a person at the time of doing an act by reason of unsoundness of mind was incapable of knowing",
+  "options": [
+   "Nature of the act",
+   "That what he is doing is wrong",
+   "That what he is doing is contrary to law",
+   "Either (A), (B) or (C)"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Human Rights & Legislation",
+  "q": "Which of the following will not fall under the offence of stalking?",
+  "options": [
+   "Following a woman",
+   "Monitoring the use of internet by a woman",
+   "Capturing image of a woman engaging in a private act",
+   "Contacting a woman to foster personal interaction"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Which of the following is/are correct about private defence? (i) Private defence is available with respect to harm to body only (ii) Private defence is available with respect to harm to body and property (iii) Private defence is available only when there is no time to have recourse to the protection of public authorities (iv) Private defence is available against persons of unsound mind",
+  "options": [
+   "Only (i) is correct",
+   "Only (ii) is correct",
+   "Both (i) and (iii) are correct",
+   "Options (ii), (iii) and (iv) are correct"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Which of the following is not correct in respect of confessions recorded by the magistrate under the provisions of BNSS?",
+  "options": [
+   "Before recording the confession, Magistrate shall inform the person that he is not bound to make a confession",
+   "Magistrate shall warn the person that confession recorded may be used as evidence against him",
+   "The person shall be sent to police custody after the confession is recorded",
+   "The statement shall be signed by the person making the confession A"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Warrant case means",
+  "options": [
+   "Offence punishable with death",
+   "Offence punishable with life imprisonment",
+   "Offence punishable with imprisonment exceeding seven years",
+   "Offence punishable with death, life imprisonment for life or with imprisonment for a term exceeding two years"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Which of the following is not a valid requirement for an FIR?",
+  "options": [
+   "It must disclose the commission of a cognizable offence",
+   "It must be given orally or in writing or by electronic means",
+   "It must be given by the victim of crime",
+   "It must be signed"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Any statement made orally or in writing to a magistrate with a view to his action under Bharatiya Nagarik Suraksha Sanhita, alleging that some person known or unknown has committed an offence is known as",
+  "options": [
+   "FIR",
+   "Complaint",
+   "Police report",
+   "Summons"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "A person having knowledge of the commission of which of the following offence has a duty to give information to the nearest magistrate or police officer.",
+  "options": [
+   "Bribery",
+   "Grievous Hurt",
+   "Wrongful Restraint",
+   "Counterfeiting coins A"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Which of the following statements is correct as per the Bharatiya Sakshya Adhiniyam 2023?",
+  "options": [
+   "Evidence includes only oral statements made by witnesses in physical presence before the court",
+   "Evidence means all statements including electronic or digital records",
+   "Evidence includes oral statements permitted by the court and documents including electronic or digital records",
+   "Evidence includes all oral statements and documents including by electronic or digital records adduced by parties"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Which of the following statements is correct regarding admissibility of a co-accused’s confession?",
+  "options": [
+   "A confession by B that “A and I murdered C” is admissible against A even if A and B are not being tried jointly",
+   "A confession by A that “B and I murdered C” can be used against B only if A and B are jointly tried for the offence",
+   "Confession of one absconding accused can never be used in trial",
+   "The confession of a co-accused is considered primary evidence"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "In a suit for declaration of legitimacy, A claims to be the legitimate son of B. The court considers that A was consistently treated as B’s son by B’s siblings and cousins. Which of the following best explains the admissibility of this evidence under the Bharatiya Sakshya Adhiniyam, 2023?",
+  "options": [
+   "The treatment by B’s relatives is irrelevant since only the father’s declaration is admissible",
+   "The conduct of family members with special knowledge of the relationship is relevant to show the existence of such a relationship",
+   "The conduct is hearsay and inadmissible",
+   "Legitimacy cannot be proved without DNA evidence or documentary proof A"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "In a boundary dispute, a party relies on a government-issued map published and sold in the market, showing the division between two villages. How will the court treat this map under Section 30 of the Bharatiya Sakshya Adhiniyam, 2023?",
+  "options": [
+   "The map is a relevant fact as it contains statements made in published charts generally offered for public sale",
+   "The map is irrelevant unless accompanied by witness testimony",
+   "The map is inadmissible unless certified by the Survey of India",
+   "The map is considered conclusive proof of the boundary"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "An accused in police custody reveals the location of a murder weapon. The police recover the weapon from the place mentioned. What portion of the accused’s statement is admissible in court under the Bharatiya Sakshya Adhiniyam, 2023?",
+  "options": [
+   "The entire statement, including motive and confession",
+   "Only the part of the statement that distinctly relates to the fact discovered",
+   "The statement is inadmissible as it was made in custody",
+   "The statement is admissible only if it was recorded by the Magistrate"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Which section of the RTI Act lists categories of information exempt from disclosure?",
+  "options": [
+   "Section 6",
+   "Section 8",
+   "Section 11",
+   "Section 2(f)"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "IT & Cyber Law",
+  "q": "Under Section 9 of the RTI Act, an information request can be rejected if:",
+  "options": [
+   "It is related to a third privacy",
+   "It invades personal privacy",
+   "It infringes copyright",
+   "It relates to the Parliament"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Human Rights & Legislation",
+  "q": "What is the main focus of section 11 in the RTI Act, 2005?",
+  "options": [
+   "Public authority obligations",
+   "Appeal process",
+   "Third party information",
+   "Suo moto disclosure A"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Which article deals with the Speaker’s right to vote in the Lok Sabha?",
+  "options": [
+   "Article 86",
+   "Article 97",
+   "Article 101",
+   "Article 100"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Maths & Mental Ability",
+  "q": "Under Article 101, if a Member of Parliament is absent for how many days, is their seat declared vacant?",
+  "options": [
+   "30 Days",
+   "60 Days",
+   "90 Days",
+   "120 Days"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "The GST Council was formed under which Article inserted by the 101st Constitutional Amendment?",
+  "options": [
+   "Article 246 A",
+   "Article 269 A",
+   "Article 279 A",
+   "Article 280"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Under which Article does the President of India may address either House or both Houses of Parliament?",
+  "options": [
+   "Article 100",
+   "Article 86",
+   "Article 92",
+   "Article 102"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Which of the following Constitutional Amendments restored the power of judicial review of Fundamental Rights curtailed during the Emergency?",
+  "options": [
+   "44th Amendment",
+   "42nd Amendment",
+   "52nd Amendment",
+   "86th Amendment"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "Under Article 106, the authority to determine salaries of Member of Parliament lies with:",
+  "options": [
+   "President",
+   "Prime Minister",
+   "Parliament by law",
+   "Finance Commission"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "The 105th Constitutional Amendment relates to:",
+  "options": [
+   "Cooperative societies",
+   "Powers of President",
+   "Restoring states’ power to identify OBCs",
+   "Scrapping Article 370 A"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Indian Constitution",
+  "q": "As per the provisions of the Information Technology Act, 2000, sensitive personal data or information shall be prescribed by the Central Government in consultation with which of the following :",
+  "options": [
+   "Professional bodies or associations as it may deem fit",
+   "Parliamentary Committee constituted as per the Act",
+   "National Human Rights Commission and other NGO’s",
+   "A Committee constituted by Supreme Court of India"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "IT & Cyber Law",
+  "q": "Match List I with List II as per the provisions of Information Technology Act, 2000 : List I List II I. Section 66C a. Cyber Terrorism II. Section 66D b. Cheating by Personation III. Section 66E c. Violation of Privacy IV. Section 66F d. Identify Theft",
+  "options": [
+   "I-d; II-b; III-c; IV-a",
+   "I-a; II-b; III-c; IV-d",
+   "I-d; II-a; III-b; IV-c",
+   "I-d; II-c; III-b; IV-a"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "As per the provisions of Information Technology Act, 2000, the punishment for identity theft is :",
+  "options": [
+   "Imprisonment upto 2 years and fine upto one lakh rupees",
+   "Imprisonment upto 3 years and fine upto one lakh rupees",
+   "Imprisonment upto 2 years and fine upto two lakhs rupees",
+   "Imprisonment upto 3 years and fine upto two lakhs rupees"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Current Affairs",
+  "q": "What is the name of the Indian government’s official digital currency?",
+  "options": [
+   "Bharat Coin",
+   "Crypto Rupee",
+   "Digital Rupee",
+   "E-Cash India"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "Which Schedule of the Information Technology Act, 2000 specifies the electronic techniques for electronic signatures?",
+  "options": [
+   "First Schedule",
+   "Second Schedule",
+   "Third Schedule",
+   "Fourth Schedule A"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "General Science",
+  "q": "How many digits are there in an IMSI number used to identify a mobile subscriber?",
+  "options": [
+   "10 digits",
+   "12 digits",
+   "15 digits",
+   "18 digits"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "IT & Cyber Law",
+  "q": "In the context of internet and mobile technology, what does the acronym GPS stand for?",
+  "options": [
+   "Global Positioning System",
+   "General Packet Switching",
+   "Global Protocol Service",
+   "Geo-Pointing Satellite"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "IT & Cyber Law",
+  "q": "Among the following which is a variant of ‘Denial-of-Service Attacks’?",
+  "options": [
+   "DDoS",
+   "DdSA",
+   "DDaS",
+   "DDsA"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "IT & Cyber Law",
+  "q": "Among the following Sections of the Information Technology Act, 2000 which Section deals with Tampering with Computer Source Code :",
+  "options": [
+   "Section 63",
+   "Section 64",
+   "Section 66",
+   "Section 65"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "IT & Cyber Law",
+  "q": "Among the following cases, in which case the Hon’ble Karnataka High Court observed ‘ATM is not a computer by itself and it is connected to a computer that performs the tasks requested by the person using ATM’s’ :",
+  "options": [
+   "Diebold Systems Pvt. Ltd. v. The Commissioner of Commercial Taxes",
+   "Dyelord Systems Pvt. Ltd. v. The Commissioner of Commercial Taxes",
+   "Grworoot Systems Pvt. Ltd. v. The Commissioner of Commercial Taxes",
+   "Byeroot Systems Pvt. Ltd. v. The Commissioner of Commercial Taxes"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Human Rights & Legislation",
+  "q": "Which Neo-Freudian emphasized social factors and minimized Freud’s focus on sexual drives?",
+  "options": [
+   "Erik Erikson",
+   "Carl Jung",
+   "Alfred Adler",
+   "Karen Horney A"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Indian History",
+  "q": "Gestalt psychologists studied the phi phenomenon to illustrate that :",
+  "options": [
+   "Movement perception is learned through reinforcement",
+   "Visual illusions are due to top-down processing",
+   "We perceive motion even when no movement occurs",
+   "Perception relies solely on retinal image changes"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Human Rights & Legislation",
+  "q": "Task-switching costs occur when performance declines due to :",
+  "options": [
+   "Divided attention across simultaneous tasks",
+   "Shifting attention between tasks",
+   "Sustained attention over time",
+   "Emotional distraction"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "IT & Cyber Law",
+  "q": "The levels of processing theory argues that memory retention depends on :",
+  "options": [
+   "The speed of learning",
+   "The depth at which information is processed",
+   "The frequency of rehearsal",
+   "The length of the retention interval"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Indian History",
+  "q": "What is the Flynn effect?",
+  "options": [
+   "The observed rise in average IQ scores over time",
+   "A type of emotional intelligence",
+   "A theory of multiple intelligences",
+   "The decline of intelligence with age"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Renaissance",
+  "q": "During a social event, a person unconsciously mirrors the smiles and laughter of others, leading to shared positive emotions. This is an example of :",
+  "options": [
+   "Emotional contagion",
+   "Cognitive appraisal",
+   "Affect labeling",
+   "Opponent-process theory A"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "IT & Cyber Law",
+  "q": "A person experiences intense fear and avoidance of flying, which disrupts their job requiring travel. Their therapist uses systematic desensitization to help them. How does this treatment work?",
+  "options": [
+   "By encouraging the person to avoid flying completely",
+   "By gradually exposing the person to flying-related stimuli while teaching relaxation techniques",
+   "By prescribing medication to suppress anxiety symptoms only",
+   "By using hypnosis to erase the fear memory"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Economy & Schemes",
+  "q": "A teacher assumes students from a certain background will perform poorly and consequently gives them less attention, which leads to poorer performance this an example of",
+  "options": [
+   "Self-fulfilling prophecy",
+   "Stereotype threat",
+   "Confirmation bias",
+   "Social loafing"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "Kerala Police & Acts",
+  "q": "During middle adulthood, a person who focuses only on personal success without Contributing to others is likely to experience :",
+  "options": [
+   "Stagnation",
+   "Industry",
+   "Initiative",
+   "Guilt"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ },
+ {
+  "topic": "IT & Cyber Law",
+  "q": "In the postconventional level, moral reasoning is motivated by :",
+  "options": [
+   "Avoiding punishment",
+   "Obeying authority",
+   "Seeking approval",
+   "Core values and universal principles A"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "difficulty": 3,
+  "year": 2025,
+  "source": "pyq",
+  "lang": "en"
+ }
+]
