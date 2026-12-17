@@ -10,6 +10,57 @@ const $ = (sel) => document.querySelector(sel);
 const app = $('#app');
 let USER = null;
 
+// ───────────────────────── PWA install ─────────────────────────
+let deferredPrompt = null;
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredPrompt = e;
+  document.body.classList.add('can-install');
+  if (USER) route(); // re-render so the install affordance appears
+});
+window.addEventListener('appinstalled', () => {
+  deferredPrompt = null;
+  localStorage.setItem('installed', '1');
+  if (USER) route();
+});
+const isStandalone = () =>
+  matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
+const canOfferInstall = () =>
+  !isStandalone() && localStorage.getItem('installed') !== '1' && (deferredPrompt || isIOS());
+
+async function doInstall() {
+  if (deferredPrompt) {
+    deferredPrompt.prompt();
+    const { outcome } = await deferredPrompt.userChoice;
+    deferredPrompt = null;
+    if (outcome === 'accepted') localStorage.setItem('installed', '1');
+    route();
+  } else if (isIOS()) {
+    iosInstallSheet();
+  }
+}
+function iosInstallSheet() {
+  const close = () => sheet.remove();
+  const sheet = el('div', { class: 'sheet-backdrop', onclick: (e) => { if (e.target === sheet) close(); } }, [
+    el('div', { class: 'sheet' }, [
+      el('h3', {}, '📲 Install on your iPhone'),
+      el('p', { class: 'muted' }, 'Safari doesn’t show an install button — add it to your Home Screen:'),
+      el('ol', {}, [
+        el('li', { html: 'Tap the <strong>Share</strong> button (□↑) in Safari’s toolbar.' }),
+        el('li', { html: 'Scroll and tap <strong>“Add to Home Screen”</strong>.' }),
+        el('li', { html: 'Tap <strong>Add</strong> — the app icon appears on your Home Screen.' }),
+      ]),
+      el('button', { class: 'btn primary', onclick: close }, 'Got it'),
+    ]),
+  ]);
+  document.body.appendChild(sheet);
+}
+const installControl = () =>
+  canOfferInstall()
+    ? el('button', { class: 'chip accent', onclick: doInstall }, ['📲', ' Install'])
+    : null;
+
 // ───────────────────────── helpers ─────────────────────────
 const el = (tag, attrs = {}, children = []) => {
   const n = document.createElement(tag);
@@ -69,19 +120,23 @@ function authView() {
 // ───────────────────────── shell ─────────────────────────
 function shell(active, body) {
   clear();
-  const nav = (label, hash, key) =>
-    el('button', { class: 'tab' + (active === key ? ' on' : ''), onclick: () => go(hash) }, label);
+  const nav = (icon, label, hash, key) =>
+    el('button', { class: 'tab' + (active === key ? ' on' : ''), onclick: () => go(hash) },
+      [el('span', { class: 'tab-i' }, icon), el('span', { class: 'tab-l' }, label)]);
   app.appendChild(el('div', { class: 'wrap' }, [
     el('header', { class: 'topbar' }, [
       el('div', { class: 'brand sm' }, [el('span', { class: 'logo' }, '✓'), el('strong', {}, 'SI PSC Prep')]),
-      el('button', { class: 'link', onclick: async () => { await signOut(); boot(); } }, 'Sign out'),
+      el('div', { class: 'topbar-actions' }, [
+        installControl(),
+        el('button', { class: 'link', onclick: async () => { await signOut(); boot(); } }, 'Sign out'),
+      ]),
     ]),
     body,
     el('nav', { class: 'tabbar' }, [
-      nav('🏠 Home', '#/', 'home'),
-      nav('📚 Practice', '#/practice', 'practice'),
-      nav('🔮 Predict', '#/predict', 'predict'),
-      nav('⚙️ Plan', '#/plan', 'plan'),
+      nav('🏠', 'Home', '#/', 'home'),
+      nav('📚', 'Practice', '#/practice', 'practice'),
+      nav('🔮', 'Predict', '#/predict', 'predict'),
+      nav('⚙️', 'Plan', '#/plan', 'plan'),
     ]),
   ]));
 }
@@ -97,8 +152,23 @@ async function homeView() {
     ? Math.ceil((new Date(profile.exam_date) - new Date()) / 86400000) : null;
 
   body.innerHTML = '';
+  if (canOfferInstall() && sessionStorage.getItem('hideInstall') !== '1') {
+    const banner = el('div', { class: 'install-banner', onclick: doInstall }, [
+      el('span', { class: 'ib-ic' }, '📲'),
+      el('div', {}, [
+        el('strong', {}, 'Install the app'),
+        el('div', { class: 'muted sm' }, 'Add to your home screen for offline practice & reminders.'),
+      ]),
+      el('span', { class: 'ib-x', onclick: (e) => { e.stopPropagation(); sessionStorage.setItem('hideInstall', '1'); banner.remove(); } }, '✕'),
+    ]);
+    body.append(banner);
+  }
   body.append(
-    el('h2', {}, `Hi ${profile?.display_name || 'there'} 👋`),
+    el('div', { class: 'hero' }, [
+      el('h2', {}, `Hi ${profile?.display_name || 'there'} 👋`),
+      el('p', { class: 'muted sm', style: 'margin:0' },
+        daysLeft != null ? `${daysLeft} days to your exam — let’s make them count.` : 'Set your exam date in Plan to unlock your daily target.'),
+    ]),
     el('div', { class: 'grid' }, [
       stat('Accuracy', pct(stats.accuracy), 'all attempts'),
       stat('Answered', String(stats.total), 'questions'),
