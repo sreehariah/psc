@@ -1,9 +1,9 @@
 :root {
   --bg: #0b0c1a;
   --bg2: #141530;
-  --surface: #181a33;
-  --surface2: #22244a;
-  --surface3: #2c2f5c;
+  --surface: #242647;
+  --surface2: #2b2e55;
+  --surface3: #353972;
   --line: rgba(255, 255, 255, .08);
   --text: #eef0fb;
   --muted: #a3a6cc;
@@ -59,8 +59,9 @@ hr { border: none; border-top: 1px solid var(--line); margin: 24px 0; }
 /* auth */
 .auth { margin: 11vh 16px 0; box-shadow: var(--shadow); animation: rise .4s ease both; }
 .card {
-  background: linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,0)) , var(--surface);
-  border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow-sm);
+  background: var(--surface);
+  border: 1px solid var(--line); border-radius: var(--radius); padding: 22px;
+  box-shadow: 0 2px 10px -6px rgba(0, 0, 0, .4);
 }
 .inp {
   width: 100%; padding: 13px 15px; margin-top: 8px; border-radius: 13px;
@@ -125,7 +126,7 @@ textarea.inp { resize: vertical; }
 .stat { padding: 16px 16px 14px; position: relative; overflow: hidden; }
 .stat::after {
   content: ""; position: absolute; inset: 0 0 auto auto; width: 70px; height: 70px;
-  background: radial-gradient(circle at 70% 30%, rgba(124,123,255,.35), transparent 70%); pointer-events: none;
+  background: radial-gradient(circle at 70% 30%, rgba(124,123,255,.18), transparent 70%); pointer-events: none;
 }
 .stat-v { font-size: 1.7rem; font-weight: 750; letter-spacing: -.02em; }
 .stat-v.big { font-size: 3.2rem; background: linear-gradient(135deg, #fff, var(--accent)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
@@ -135,8 +136,8 @@ textarea.inp { resize: vertical; }
 /* hero */
 .hero {
   padding: 20px; margin-bottom: 4px; border-radius: var(--radius);
-  background: linear-gradient(135deg, rgba(124,123,255,.22), rgba(192,132,252,.14));
-  border: 1px solid rgba(124, 123, 255, .3);
+  background: linear-gradient(135deg, rgba(124,123,255,.14), rgba(192,132,252,.08));
+  border: 1px solid rgba(124, 123, 255, .22);
 }
 .hero h2 { margin: 0 0 4px; font-size: 1.45rem; }
 
@@ -177,7 +178,7 @@ textarea.inp { resize: vertical; }
 /* forms */
 .field { display: block; margin-top: 14px; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.target { background: linear-gradient(135deg, rgba(124,123,255,.16), rgba(192,132,252,.1)); border-color: rgba(124,123,255,.3); }
+.target { background: linear-gradient(135deg, rgba(124,123,255,.1), rgba(192,132,252,.06)); border-color: rgba(124,123,255,.22); }
 
 /* iOS install sheet */
 .sheet-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 50; display: grid; place-items: end center; animation: fade .2s ease; }

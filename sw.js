@@ -1,5 +1,5 @@
 // Service worker: offline shell cache + Web Push display.
-const CACHE = 'psc-shell-v3';
+const CACHE = 'psc-shell-v4';
 const ASSETS = [
   './', './index.html', './css/styles.css',
   './js/app.js', './js/store.js', './js/config.js', './js/notifications.js',
